@@ -1,0 +1,3 @@
+user_id,timestamp,event_type
+101,2026-12-20 09:00:00,LOGIN
+102,2026-12-20 10:00:00,FILE_ACCESS

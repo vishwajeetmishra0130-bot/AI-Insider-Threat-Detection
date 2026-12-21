@@ -1,0 +1,3 @@
+user_id,date,total_events,login_count,file_access_count,failed_login_count,usb_event_count,after_hours_count,anomaly_score,prediction,risk_level
+102,2026-12-19,1,0,1,2,1,1,-0.024019241765505406,1,Medium
+104,2026-12-19,2,1,0,7,2,2,0.024019241765505406,-1,High
